@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wrap Poulet-Avocat Tex-Mex | Recette Adaptable</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --beige-light: #FAF7F2;
+            --beige: #F5EFE6;
+            --beige-dark: #E8DFD0;
+            --brown-light: #C4A77D;
+            --brown: #8B7355;
+            --brown-dark: #5C4D3C;
+            --black: #2D2A26;
+            --white: #FFFFFF;
+            --green: #4A7C59;
+            --green-light: #E8F0EA;
+            --red: #C45C4A;
+            --red-light: #FAEAE8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--beige-light);
+            color: var(--black);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--white);
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+
+        .brand {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--brown);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        .brand span {
+            font-weight: 600;
+            color: var(--brown-dark);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: clamp(32px, 8vw, 48px);
+            font-weight: 500;
+            color: var(--brown-dark);
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            color: var(--brown);
+            margin-bottom: 24px;
+        }
+
+        .meta {
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            flex-wrap: wrap;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            color: var(--brown);
+        }
+
+        .meta-item svg {
+            width: 18px;
+            height: 18px;
+            stroke: var(--brown-light);
+        }
+
+        /* Section commune */
+        section {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 32px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 20px rgba(93, 77, 60, 0.06);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 22px;
+            font-weight: 500;
+            color: var(--brown-dark);
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        h2 .icon {
+            width: 32px;
+            height: 32px;
+            background: var(--beige);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        h2 svg {
+            width: 18px;
+            height: 18px;
+            stroke: var(--brown);
+        }
+
+        /* Contrôles */
+        .controls-grid {
+            display: grid;
+            gap: 28px;
+        }
+
+        .control-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .control-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .control-label {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--brown-dark);
+        }
+
+        /* Slider custom avec labels intégrés */
+        .slider-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .slider-label-left,
+        .slider-label-right {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--brown);
+            white-space: nowrap;
+            letter-spacing: 0.5px;
+        }
+
+        .slider-container {
+            position: relative;
+            flex: 1;
+        }
+
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 100%;
+            height: 8px;
+            background: linear-gradient(to right, var(--beige-dark), var(--brown-light));
+            border-radius: 4px;
+            outline: none;
+            cursor: pointer;
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 28px;
+            height: 28px;
+            background: var(--white);
+            border: 3px solid var(--brown);
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(93, 77, 60, 0.25);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.1);
+            box-shadow: 0 4px 14px rgba(93, 77, 60, 0.35);
+        }
+
+        input[type="range"]::-moz-range-thumb {
+            width: 28px;
+            height: 28px;
+            background: var(--white);
+            border: 3px solid var(--brown);
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(93, 77, 60, 0.25);
+        }
+
+        /* Toggle tortilla */
+        .toggle-row {
+            display: flex;
+            gap: 12px;
+        }
+
+        .toggle-btn {
+            flex: 1;
+            padding: 14px 20px;
+            border: 2px solid var(--beige-dark);
+            background: var(--white);
+            border-radius: 12px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--brown);
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .toggle-btn:hover {
+            border-color: var(--brown-light);
+        }
+
+        .toggle-btn.active {
+            background: var(--brown-dark);
+            border-color: var(--brown-dark);
+            color: var(--white);
+        }
+
+        .toggle-btn small {
+            display: block;
+            font-size: 12px;
+            font-weight: 400;
+            opacity: 0.7;
+            margin-top: 2px;
+        }
+
+        /* Toggle protéines - 3 options */
+        .protein-toggle {
+            display: flex;
+            gap: 10px;
+        }
+
+        .protein-btn {
+            flex: 1;
+            padding: 16px 12px;
+            border: 2px solid var(--beige-dark);
+            background: var(--white);
+            border-radius: 12px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--brown);
+            cursor: pointer;
+            transition: all 0.25s ease;
+            text-align: center;
+        }
+
+        .protein-btn:hover {
+            border-color: var(--brown-light);
+        }
+
+        .protein-btn.active {
+            background: var(--green);
+            border-color: var(--green);
+            color: var(--white);
+        }
+
+        .protein-btn .emoji {
+            font-size: 20px;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .protein-btn .label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+
+        .protein-btn .desc {
+            display: block;
+            font-size: 11px;
+            font-weight: 400;
+            opacity: 0.8;
+        }
+
+        /* Macros résumé */
+        .macros-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+
+        .macro-card {
+            background: var(--beige-light);
+            border-radius: 14px;
+            padding: 16px 12px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .macro-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .macro-card.highlight-green {
+            background: var(--green-light);
+        }
+
+        .macro-card.highlight-green .macro-value {
+            color: var(--green);
+        }
+
+        .macro-value {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 26px;
+            font-weight: 500;
+            color: var(--brown-dark);
+            line-height: 1.2;
+        }
+
+        .macro-unit {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            color: var(--brown);
+        }
+
+        .macro-label {
+            font-size: 12px;
+            color: var(--brown);
+            margin-top: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Ingrédients */
+        .ingredients-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .ingredient-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 18px;
+            background: var(--beige-light);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .ingredient-row:hover {
+            background: var(--beige);
+        }
+
+        .ingredient-info {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .ingredient-emoji {
+            font-size: 24px;
+            width: 40px;
+            height: 40px;
+            background: var(--white);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .ingredient-name {
+            font-weight: 500;
+            color: var(--brown-dark);
+        }
+
+        .ingredient-detail {
+            font-size: 13px;
+            color: var(--brown);
+            margin-top: 2px;
+        }
+
+        .ingredient-quantity {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 20px;
+            font-weight: 500;
+            color: var(--brown-dark);
+            text-align: right;
+            min-width: 80px;
+            transition: all 0.3s ease;
+        }
+
+        .ingredient-quantity span {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-weight: 400;
+            color: var(--brown);
+        }
+
+        /* Instructions */
+        .steps-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .step {
+            display: flex;
+            gap: 18px;
+        }
+
+        .step-number {
+            width: 36px;
+            height: 36px;
+            background: var(--brown-dark);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex: 1;
+            padding-top: 6px;
+        }
+
+        .step-title {
+            font-weight: 600;
+            color: var(--brown-dark);
+            margin-bottom: 6px;
+        }
+
+        .step-text {
+            font-size: 15px;
+            color: var(--brown);
+            line-height: 1.7;
+        }
+
+        /* Footer */
+        .tips {
+            background: var(--beige);
+            border-radius: 14px;
+            padding: 20px 24px;
+            margin-top: 8px;
+        }
+
+        .tips-title {
+            font-weight: 600;
+            color: var(--brown-dark);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .tips-text {
+            font-size: 14px;
+            color: var(--brown);
+            line-height: 1.7;
+        }
+
+        /* Responsive */
+        @media (max-width: 520px) {
+            .container {
+                padding: 24px 16px 60px;
+            }
+
+            section {
+                padding: 24px 20px;
+                border-radius: 16px;
+            }
+
+            .macros-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .meta {
+                gap: 20px;
+            }
+
+            .toggle-row {
+                flex-direction: column;
+            }
+
+            .protein-toggle {
+                flex-direction: column;
+            }
+
+            .protein-btn {
+                flex-direction: row;
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                text-align: left;
+                padding: 14px 18px;
+            }
+
+            .protein-btn .emoji {
+                margin-bottom: 0;
+                font-size: 24px;
+            }
+
+            .protein-btn .text-wrap {
+                flex: 1;
+            }
+
+            .slider-label-left,
+            .slider-label-right {
+                font-size: 11px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease forwards;
+        }
+
+        section:nth-child(2) { animation-delay: 0.1s; }
+        section:nth-child(3) { animation-delay: 0.2s; }
+        section:nth-child(4) { animation-delay: 0.3s; }
+
+        .ingredient-quantity, .macro-value {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="brand">Arthur Hénon · <span>AH Coaching</span></div>
+            <span class="tag">Recette adaptable</span>
+            <h1>Wrap Poulet-Avocat</h1>
+            <p class="subtitle">Façon Tex-Mex • Équilibré & Savoureux</p>
+            <div class="meta">
+                <div class="meta-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <span>15 min</span>
+                </div>
+                <div class="meta-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013-1.6 8.25 8.25 0 013.362-2.786z" />
+                    </svg>
+                    <span>Facile</span>
+                </div>
+                <div class="meta-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                    <span>Healthy</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Personnalisation -->
+        <section>
+            <h2>
+                <span class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6h9.75M10.5 6a1.5 1.5 0 11-3 0m3 0a1.5 1.5 0 10-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-9.75 0h9.75" />
+                    </svg>
+                </span>
+                Personnalise ta recette
+            </h2>
+
+            <div class="controls-grid">
+                <!-- Tortilla -->
+                <div class="control-group">
+                    <div class="control-header">
+                        <span class="control-label">Nombre de tortillas</span>
+                    </div>
+                    <div class="toggle-row">
+                        <button class="toggle-btn active" data-tortilla="1" onclick="setTortilla(1)">
+                            1 tortilla
+                            <small>≈ 120 kcal</small>
+                        </button>
+                        <button class="toggle-btn" data-tortilla="2" onclick="setTortilla(2)">
+                            2 tortillas
+                            <small>≈ 240 kcal</small>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Calories - curseur simplifié -->
+                <div class="control-group">
+                    <div class="control-header">
+                        <span class="control-label">Taille de la portion</span>
+                    </div>
+                    <div class="slider-wrapper">
+                        <span class="slider-label-left">− kcals</span>
+                        <div class="slider-container">
+                            <input type="range" id="calories-slider" min="250" max="1000" step="50" value="500" oninput="updateRecipe()">
+                        </div>
+                        <span class="slider-label-right">+ kcals</span>
+                    </div>
+                </div>
+
+                <!-- Niveau de protéines -->
+                <div class="control-group">
+                    <div class="control-header">
+                        <span class="control-label">Niveau de protéines</span>
+                    </div>
+                    <div class="protein-toggle">
+                        <button class="protein-btn" data-protein="low" onclick="setProteinLevel('low')">
+                            <span class="emoji">🥗</span>
+                            <span class="text-wrap">
+                                <span class="label">Équilibré</span>
+                                <span class="desc">~20% protéines</span>
+                            </span>
+                        </button>
+                        <button class="protein-btn active" data-protein="medium" onclick="setProteinLevel('medium')">
+                            <span class="emoji">💪</span>
+                            <span class="text-wrap">
+                                <span class="label">Protéiné</span>
+                                <span class="desc">~30% protéines</span>
+                            </span>
+                        </button>
+                        <button class="protein-btn" data-protein="high" onclick="setProteinLevel('high')">
+                            <span class="emoji">🏋️</span>
+                            <span class="text-wrap">
+                                <span class="label">Hyper-prot</span>
+                                <span class="desc">~40% protéines</span>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Macros -->
+            <div class="macros-grid" style="margin-top: 28px;">
+                <div class="macro-card highlight-green">
+                    <div class="macro-value" id="macro-cal">500</div>
+                    <div class="macro-label">Calories</div>
+                </div>
+                <div class="macro-card highlight-green">
+                    <div class="macro-value" id="macro-prot">35<span class="macro-unit">g</span></div>
+                    <div class="macro-label">Protéines</div>
+                </div>
+                <div class="macro-card">
+                    <div class="macro-value" id="macro-carb">42<span class="macro-unit">g</span></div>
+                    <div class="macro-label">Glucides</div>
+                </div>
+                <div class="macro-card">
+                    <div class="macro-value" id="macro-fat">18<span class="macro-unit">g</span></div>
+                    <div class="macro-label">Lipides</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ingrédients -->
+        <section>
+            <h2>
+                <span class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 002.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 00-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25zM6.75 12h.008v.008H6.75V12zm0 3h.008v.008H6.75V15zm0 3h.008v.008H6.75V18z" />
+                    </svg>
+                </span>
+                Ingrédients
+            </h2>
+
+            <div class="ingredients-list">
+                <div class="ingredient-row">
+                    <div class="ingredient-info">
+                        <span class="ingredient-emoji">🫓</span>
+                        <div>
+                            <div class="ingredient-name">Tortilla complète</div>
+                            <div class="ingredient-detail">Blé complet</div>
+                        </div>
+                    </div>
+                    <div class="ingredient-quantity" id="ing-tortilla">1 <span>unité</span></div>
+                </div>
+
+                <div class="ingredient-row">
+                    <div class="ingredient-info">
+                        <span class="ingredient-emoji">🍗</span>
+                        <div>
+                            <div class="ingredient-name">Poulet grillé</div>
+                            <div class="ingredient-detail">Épicé paprika, cumin, ail</div>
+                        </div>
+                    </div>
+                    <div class="ingredient-quantity" id="ing-poulet">120 <span>g</span></div>
+                </div>
+
+                <div class="ingredient-row">
+                    <div class="ingredient-info">
+                        <span class="ingredient-emoji">🥑</span>
+                        <div>
+                            <div class="ingredient-name">Avocat</div>
+                            <div class="ingredient-detail">Écrasé ou en tranches</div>
+                        </div>
+                    </div>
+                    <div class="ingredient-quantity" id="ing-avocat">50 <span>g</span></div>
+                </div>
+
+                <div class="ingredient-row">
+                    <div class="ingredient-info">
+                        <span class="ingredient-emoji">🫘</span>
+                        <div>
+                            <div class="ingredient-name">Haricots noirs</div>
+                            <div class="ingredient-detail">En conserve, égouttés</div>
+                        </div>
+                    </div>
+                    <div class="ingredient-quantity" id="ing-haricots">40 <span>g</span></div>
+                </div>
+
+                <div class="ingredient-row">
+                    <div class="ingredient-info">
+                        <span class="ingredient-emoji">🌽</span>
+                        <div>
+                            <div class="ingredient-name">Maïs</div>
+                            <div class="ingredient-detail">Grillé si possible</div>
+                        </div>
+                    </div>
+                    <div class="ingredient-quantity" id="ing-mais">30 <span>g</span></div>
+                </div>
+
+                <div class="ingredient-row">
+                    <div class="ingredient-info">
+                        <span class="ingredient-emoji">🥛</span>
+                        <div>
+                            <div class="ingredient-name" id="dairy-name">Yaourt grec 0%</div>
+                            <div class="ingredient-detail">Alternative : crème fraîche légère</div>
+                        </div>
+                    </div>
+                    <div class="ingredient-quantity" id="ing-dairy">20 <span>g</span></div>
+                </div>
+
+                <div class="ingredient-row" style="background: transparent; padding: 8px 18px;">
+                    <div class="ingredient-info">
+                        <span class="ingredient-emoji">🌿</span>
+                        <div>
+                            <div class="ingredient-name">Coriandre fraîche</div>
+                            <div class="ingredient-detail">+ jus de citron vert</div>
+                        </div>
+                    </div>
+                    <div class="ingredient-quantity" style="color: var(--brown-light); font-size: 16px;">À volonté</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instructions -->
+        <section>
+            <h2>
+                <span class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.631 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 01-2.448-2.448 14.9 14.9 0 01.06-.312m-2.24 2.39a4.493 4.493 0 00-1.757 4.306 4.493 4.493 0 004.306-1.758M16.5 9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z" />
+                    </svg>
+                </span>
+                Préparation
+            </h2>
+
+            <div class="steps-list">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <div class="step-title">Préparer le poulet</div>
+                        <div class="step-text">Couper le poulet en lanières. Assaisonner avec paprika, cumin et ail en poudre. Faire revenir à feu vif 5-6 min jusqu'à coloration.</div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <div class="step-title">Préparer la garniture</div>
+                        <div class="step-text">Écraser l'avocat à la fourchette avec un filet de citron vert. Rincer et égoutter les haricots noirs et le maïs.</div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <div class="step-title">Chauffer la tortilla</div>
+                        <div class="step-text">Passer la tortilla 30 secondes à la poêle sèche ou au micro-ondes pour la rendre souple.</div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <div class="step-title">Assembler le wrap</div>
+                        <div class="step-text">Étaler l'avocat au centre, ajouter le poulet, les haricots, le maïs, une touche de yaourt grec et la coriandre. Replier les côtés puis rouler serré.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tips">
+                <div class="tips-title">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 10-7.517 0c.85.493 1.509 1.333 1.509 2.316V18" />
+                    </svg>
+                    Astuce meal prep
+                </div>
+                <div class="tips-text">
+                    Prépare le poulet et la garniture la veille. Le matin, assemble en 2 minutes. Le wrap se conserve 24h au frigo enveloppé dans du film alimentaire — parfait pour emporter au bureau !
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Valeurs nutritionnelles pour 100g (sauf tortilla = 1 unité)
+        const nutrition = {
+            tortilla: { cal: 120, prot: 3, carb: 20, fat: 3 }, // par unité (40g)
+            poulet: { cal: 165, prot: 31, carb: 0, fat: 3.5 },
+            avocat: { cal: 160, prot: 2, carb: 9, fat: 15 },
+            haricots: { cal: 130, prot: 9, carb: 20, fat: 0.5 },
+            mais: { cal: 90, prot: 3, carb: 16, fat: 1 },
+            yaourt: { cal: 55, prot: 10, carb: 4, fat: 0 }
+        };
+
+        // Ratios de protéines selon le niveau (% des calories totales provenant des protéines)
+        // 1g protéine = 4 kcal
+        const proteinLevels = {
+            low: 0.20,    // 20% des calories en protéines
+            medium: 0.30, // 30% des calories en protéines
+            high: 0.40    // 40% des calories en protéines
+        };
+
+        // État actuel
+        let state = {
+            tortillas: 1,
+            targetCal: 500,
+            proteinLevel: 'medium'
+        };
+
+        // Quantités calculées
+        let quantities = {
+            tortilla: 1,
+            poulet: 120,
+            avocat: 50,
+            haricots: 40,
+            mais: 30,
+            yaourt: 20
+        };
+
+        function setTortilla(num) {
+            state.tortillas = num;
+            
+            // Update toggle buttons
+            document.querySelectorAll('.toggle-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (parseInt(btn.dataset.tortilla) === num) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            updateRecipe();
+        }
+
+        function setProteinLevel(level) {
+            state.proteinLevel = level;
+            
+            // Update toggle buttons
+            document.querySelectorAll('.protein-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.dataset.protein === level) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            updateRecipe();
+        }
+
+        function updateRecipe() {
+            // Lire le slider calories
+            state.targetCal = parseInt(document.getElementById('calories-slider').value);
+            
+            // Calculer les quantités
+            calculateQuantities();
+            
+            // Mettre à jour l'affichage
+            updateDisplay();
+        }
+
+        function calculateQuantities() {
+            const targetCal = state.targetCal;
+            const proteinRatio = proteinLevels[state.proteinLevel];
+            
+            // Calculer les protéines cibles en grammes
+            // protéines (g) = (calories * ratio) / 4 (car 1g prot = 4 kcal)
+            const targetProt = (targetCal * proteinRatio) / 4;
+            
+            // Étape 1: Fixer les tortillas
+            const tortillaCal = state.tortillas * nutrition.tortilla.cal;
+            const tortillaProt = state.tortillas * nutrition.tortilla.prot;
+            const tortillaCarb = state.tortillas * nutrition.tortilla.carb;
+            const tortillaFat = state.tortillas * nutrition.tortilla.fat;
+            
+            // Calories et protéines restantes
+            let remainingCal = targetCal - tortillaCal;
+            let remainingProt = targetProt - tortillaProt;
+            
+            // S'assurer qu'on a des valeurs positives
+            remainingCal = Math.max(remainingCal, 50);
+            remainingProt = Math.max(remainingProt, 5);
+            
+            // Étape 2: Calculer le poulet pour atteindre les protéines
+            // Le poulet apporte 31g prot / 100g et le yaourt 10g prot / 100g
+            // On utilise principalement le poulet, le yaourt en complément
+            
+            // Ratio poulet/yaourt pour les protéines : 85% poulet, 15% yaourt
+            const protFromPoulet = remainingProt * 0.85;
+            const protFromYaourt = remainingProt * 0.15;
+            
+            let pouletG = (protFromPoulet / nutrition.poulet.prot) * 100;
+            let yaourtG = (protFromYaourt / nutrition.yaourt.prot) * 100;
+            
+            // Limites min/max
+            pouletG = Math.max(50, Math.min(pouletG, 300));
+            yaourtG = Math.max(10, Math.min(yaourtG, 80));
+            
+            // Arrondir à 5g
+            pouletG = Math.round(pouletG / 5) * 5;
+            yaourtG = Math.round(yaourtG / 5) * 5;
+            
+            // Calculer les calories utilisées par poulet et yaourt
+            const pouletCal = (pouletG / 100) * nutrition.poulet.cal;
+            const yaourtCal = (yaourtG / 100) * nutrition.yaourt.cal;
+            
+            // Étape 3: Répartir les calories restantes entre avocat, haricots, maïs
+            let calForSides = remainingCal - pouletCal - yaourtCal;
+            calForSides = Math.max(calForSides, 30);
+            
+            // Répartition : avocat 35%, haricots 40%, maïs 25%
+            const avocatCal = calForSides * 0.35;
+            const haricotsCal = calForSides * 0.40;
+            const maisCal = calForSides * 0.25;
+            
+            // Convertir en grammes
+            let avocatG = (avocatCal / nutrition.avocat.cal) * 100;
+            let haricotsG = (haricotsCal / nutrition.haricots.cal) * 100;
+            let maisG = (maisCal / nutrition.mais.cal) * 100;
+            
+            // Limites min/max
+            avocatG = Math.max(15, Math.min(avocatG, 150));
+            haricotsG = Math.max(20, Math.min(haricotsG, 120));
+            maisG = Math.max(15, Math.min(maisG, 100));
+            
+            // Arrondir à 5g
+            avocatG = Math.round(avocatG / 5) * 5;
+            haricotsG = Math.round(haricotsG / 5) * 5;
+            maisG = Math.round(maisG / 5) * 5;
+            
+            // Stocker les quantités
+            quantities = {
+                tortilla: state.tortillas,
+                poulet: pouletG,
+                avocat: avocatG,
+                haricots: haricotsG,
+                mais: maisG,
+                yaourt: yaourtG
+            };
+        }
+
+        function calculateMacros() {
+            let totalCal = 0, totalProt = 0, totalCarb = 0, totalFat = 0;
+            
+            // Tortilla (par unité)
+            totalCal += quantities.tortilla * nutrition.tortilla.cal;
+            totalProt += quantities.tortilla * nutrition.tortilla.prot;
+            totalCarb += quantities.tortilla * nutrition.tortilla.carb;
+            totalFat += quantities.tortilla * nutrition.tortilla.fat;
+            
+            // Autres ingrédients (pour 100g)
+            const ingredients = ['poulet', 'avocat', 'haricots', 'mais', 'yaourt'];
+            ingredients.forEach(ing => {
+                const ratio = quantities[ing] / 100;
+                totalCal += nutrition[ing].cal * ratio;
+                totalProt += nutrition[ing].prot * ratio;
+                totalCarb += nutrition[ing].carb * ratio;
+                totalFat += nutrition[ing].fat * ratio;
+            });
+            
+            return {
+                cal: Math.round(totalCal),
+                prot: Math.round(totalProt),
+                carb: Math.round(totalCarb),
+                fat: Math.round(totalFat)
+            };
+        }
+
+        function updateDisplay() {
+            // Mettre à jour les quantités d'ingrédients
+            document.getElementById('ing-tortilla').innerHTML = `${quantities.tortilla} <span>unité${quantities.tortilla > 1 ? 's' : ''}</span>`;
+            document.getElementById('ing-poulet').innerHTML = `${quantities.poulet} <span>g</span>`;
+            document.getElementById('ing-avocat').innerHTML = `${quantities.avocat} <span>g</span>`;
+            document.getElementById('ing-haricots').innerHTML = `${quantities.haricots} <span>g</span>`;
+            document.getElementById('ing-mais').innerHTML = `${quantities.mais} <span>g</span>`;
+            document.getElementById('ing-dairy').innerHTML = `${quantities.yaourt} <span>g</span>`;
+            
+            // Calculer et afficher les macros
+            const macros = calculateMacros();
+            
+            document.getElementById('macro-cal').textContent = macros.cal;
+            document.getElementById('macro-prot').innerHTML = `${macros.prot}<span class="macro-unit">g</span>`;
+            document.getElementById('macro-carb').innerHTML = `${macros.carb}<span class="macro-unit">g</span>`;
+            document.getElementById('macro-fat').innerHTML = `${macros.fat}<span class="macro-unit">g</span>`;
+        }
+
+        // Initialisation
+        updateRecipe();
+    </script>
+</body>
+</html>
